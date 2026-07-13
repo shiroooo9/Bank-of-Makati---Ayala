@@ -1,0 +1,45 @@
+﻿Data they consider
+  
+
+* Identification of Principal Borrower (PB):
+   * Valid ID's (Drivers' License, Philippine Passport, Pag-ibig ID.) - getting ID Number, validation date, address (for reference), signature (for reference).
+   * Company ID to confirm work identification.
+* Documents Requested
+   * Contract of Employment, POEA, Payslip, ITR, etc.
+      * Basic Monthly Salary - Confirmation of input in the CAF (Client Application Form).
+      * Allowances - if applicable
+      * Mostly all of the overall salary per month of the PB to compute if its in the threshold/percentage allowed.
+* Buyer's Information System (BIS) from developer.
+   * for reference also.
+* Statement of Account (SOA)
+* Letter of Authority - to present that they are approved to do CI.
+   * They gather the date it was signed.
+* Transfer Certificate Title (TCT)
+   * for double checking of developer in the CAF address as well as if same address that's in the collateral.
+* Condominium Certificate of Title (CCT)
+   * for double checking of developer in the CAF address as well as if same address.
+* ARSS (Scoring of Account Officer)
+* always to follow (no more information abt that)
+* Civil Status Documents:
+   * Married (PSA, NSO Marriage Certificate) - Name references as well as checking of Maiden Name of the wife for checking in loans and reports in (NFIS and BRAS)
+   * Single (Cenomar) - Name reference and as well as to verify the PB if single. 6 months validity.
+* Dependents, Co-borrower, and Attorney In Fact (AIF)
+   * Dependents - to see if they are providing for someone (child, relative, etc).
+* Remarks and Terms and Conditions
+   * they update this if there are more requirements or documents that the client/developer that needs to be comply.
+* Appraisal Report - needed for big contracts ranging from 20M and above
+* Officers gather registered owners, sqm, value/sqm, and loanable amount.
+* Valid and Documents as well of the owner for verification and checking.
+
+
+Loan And Record Checking  
+* Negative File Information System (NFIS)  
+   * Adverse Findings, Name and Address (For References), Date.
+   * Borrower Risk Assessment System (BRAS)  
+      * Records with PEP's, BSP (Finance), Name and Address (For references) Date.
+      * TransUnion Record (TU)  
+         * score, risk grade, date, credit cards opened, past due, delays, and dates are reflected to gather for checking.
+         * Under Bank of Makati Loans:  
+            * LMS of Bank of Makati - Motorcycle Loan old system.
+            * Finn One - Auto-Loan, Business Loan, Microfinance Loan.
+            * New Gen - Latest loan updates.
